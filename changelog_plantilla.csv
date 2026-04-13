@@ -1,0 +1,2 @@
+fecha,version,tipo,descripcion,archivos_impactados,variables_impactadas,motivacion,autor,revision,impacto_resultados,scripts_relacionados,validaciones,doi_uri,checksums,notas
+2025-10-15,2.0.0,Changed,Recodificación de var_sector según clasificación X,data/encuesta.csv,var_sector,Issue #42,M. Koelbl,Aprobado por J. Pérez,"Sí, re-ejecutar análisis de sección 3",scripts/cleaning.R; notebooks/02-transform.ipynb,Tests de integridad ok; tamaños esperados,https://doi.org/...,SHA256(data/encuesta.csv)=abc123…,—

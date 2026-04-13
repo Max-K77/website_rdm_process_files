@@ -1,0 +1,41 @@
+{
+  "release": {
+    "version": "2.0.0",
+    "date": "2025-10-15",
+    "summary": "Transformaciones mayores y recodificaciones.",
+    "doi_uri": "https://doi.org/...",
+    "owner": [
+      "M. Koelbl"
+    ],
+    "changes": [
+      {
+        "type": "Changed",
+        "description": "Recodificación de var_sector según clasificación X",
+        "files": [
+          "data/encuesta.csv"
+        ],
+        "variables": [
+          "var_sector"
+        ],
+        "issue_ref": "ISSUE-42",
+        "scripts": [
+          "scripts/cleaning.R",
+          "notebooks/02-transform.ipynb"
+        ],
+        "qa": [
+          "tests_integridad_ok",
+          "tamaño_esperado_ok"
+        ],
+        "repro_impact": {
+          "results_change": true,
+          "actions": [
+            "re-ejecutar analítica sección 3"
+          ]
+        },
+        "checksums": {
+          "data/encuesta.csv": "sha256:abc123…"
+        }
+      }
+    ]
+  }
+}
